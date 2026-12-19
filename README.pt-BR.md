@@ -14,7 +14,9 @@ Coleções de manuscritos; bibliotecas de empréstimo; espaços digitais de apre
 
 ## Capturas e demonstração
 
-<!-- real-demo -->
+![Screenshot](assets/screen.png)
+
+![Demo](assets/demo.gif)
 
 Capturas reais são geradas pelo [workflow de testes](https://github.com/allyxzs/ara2342/actions).
 
